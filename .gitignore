@@ -1,0 +1,24 @@
+# Compiled class files
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.settings/
+.lsp/
+.clj-kondo/
+
+# Build outputs
+target/
+out/
+dist/
+bin/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
